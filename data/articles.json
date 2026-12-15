@@ -138,5 +138,294 @@
         "https://www.britannica.com/plant/pear"
       ]
     ]
+  },
+  "07": {
+    "name": "アイスクリームビーン",
+    "latin": "Inga edulis",
+    "authority": "Mart.",
+    "family": "マメ科 インガ属",
+    "origin": "南アメリカ熱帯域",
+    "season": "主に雨季",
+    "seasonLabel": "結実期",
+    "photo": "inga-pod",
+    "caption": "さやの内側。綿状の白い果肉が、黒い種子を一粒ずつ包む。",
+    "author": "Dick Culbert",
+    "license": "by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inga_edulis%2C_the_Icecream_Bean_%2810108387745%29.jpg",
+    "summary": "南米の熱帯に自生するマメ科の高木。長さ１メートルに達するさやをつける。甘い果肉に包まれた種子は乾燥に弱く、さやの中で発芽することがある。",
+    "chapters": [
+      {
+        "title": "基本情報",
+        "facts": [
+          [
+            "主な自生地",
+            "ブラジル、ペルー、ボリビア、エクアドル、コロンビア"
+          ],
+          [
+            "現地名",
+            "guaba、guamo など（スペイン語）"
+          ],
+          [
+            "樹高",
+            "最大約30 m"
+          ],
+          [
+            "果実",
+            "細長い円筒形の豆果。直線状かららせん状まで"
+          ],
+          [
+            "食用部位",
+            "種子を包む白い果肉"
+          ],
+          [
+            "結実期",
+            "主に雨季。アマゾン西部では10月頃からが盛期"
+          ]
+        ],
+        "sections": [
+          [
+            "名前の由来",
+            "属名 Inga は南米のトゥピの人々による呼び名に、種小名 edulis はラテン語で「食べられる」を意味する語に由来する。"
+          ]
+        ]
+      },
+      {
+        "title": "果実と種子",
+        "images": [
+          {
+            "photo": "inga-fruit",
+            "caption": "ペルー、ウルバンバ。左下の白線は5 cm。",
+            "author": "Jason Hollinger",
+            "license": "by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ice-cream-bean_-_Guaba_-_Flickr_-_pellaea.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "さやの構造",
+            "表面には縦方向に盛り上がった筋が走る。さやを縦に開くと、内側には白い房が一列に並ぶ。一房の中心にあるのが、マメにあたる種子である。"
+          ],
+          [
+            "味と食感",
+            "白い果肉には甘みと芳香がある。見た目は綿に似ているが、水分を含み、半透明のゼリーにたとえられることもある。"
+          ],
+          [
+            "食べ方と流通",
+            "白い房を取り出し、果肉を種子から外しながら生で食べる。菓子の風味づけにも使われる。ブラジルやエクアドルなどの市場で売られ、ペルーのアマゾン川流域にある都市イキトスでは、路上で販売される様子も記録されている。"
+          ],
+          [
+            "さやの中での発芽",
+            "種子は乾燥すると発芽能力を失いやすい。こうした性質を持つ種子を「難貯蔵性種子」という。栽培資料に記載された保存期間の目安はわずか２週間で、さやが開く前に根を出すこともある。"
+          ],
+          [
+            "種子を運ぶ動物",
+            "サルや鳥が白い果肉を食べ、種子を運ぶ。地面に落ちた種子は生存に水分を必要とし、湿った場所では数日で発芽することが多い。"
+          ]
+        ]
+      },
+      {
+        "title": "花・葉と生育環境",
+        "images": [
+          {
+            "photo": "inga-flower",
+            "caption": "白いおしべの束（コロンビア）",
+            "author": "Dick Culbert",
+            "license": "by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Inga_edulis%2C_flower_of_the_Icecream_Bean_%2810108479523%29.jpg"
+          },
+          {
+            "photo": "inga-leaf",
+            "caption": "葉の軸にある花外蜜腺（ブラジル）",
+            "author": "João Medeiros",
+            "license": "by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Inga_edulis.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "花のつくり",
+            "葉の付け根に小さな花が穂状に集まる。白い刷毛のように見える部分は、長さ約4.5 cmに達する多数のおしべ。根元は互いにつながって筒状になり、先端は細い糸のように分かれて広がる。"
+          ],
+          [
+            "葉にもある蜜腺",
+            "一枚の葉は、中央の軸と、その左右に対になってつく４〜６組の小葉からなる。こうした葉を羽状複葉と呼ぶ。軸の先端に近い小葉ほど大きく、長さは最大約18 cmに達する。",
+            "左右の小葉の間にある黄色い突起は、蜜を分泌する器官。花以外の部分にある蜜腺を「花外蜜腺」と呼ぶ。"
+          ],
+          [
+            "自生地",
+            "熱帯低地の雨林で、倒木の跡など光が差す場所に育つ。年に２〜３か月水に浸る氾濫原にも生える。"
+          ]
+        ],
+        "facts": [
+          [
+            "生育標高",
+            "海抜０〜1,600 m"
+          ],
+          [
+            "土壌",
+            "酸性の強い土壌や養分の乏しい土地にも適応"
+          ]
+        ]
+      },
+      {
+        "title": "農園での利用",
+        "images": [
+          {
+            "photo": "inga-tree",
+            "caption": "コーヒー農園で枝を広げるアイスクリームビーン。",
+            "author": "Burkhard Mücke",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Inga_edulis_04.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "コーヒーとカカオの日陰樹",
+            "19世紀初めからコーヒーやカカオの栽培に利用されてきた。低い位置から枝が横に広がり、短期間で木陰をつくる。剪定後もよく芽吹くため、日当たりを調整しやすい。"
+          ],
+          [
+            "地表を覆う枝葉",
+            "葉は窒素やリグニンに富み、分解が遅い。畑に敷くと長く地表を覆い、雑草の生育を抑える。傾斜地の試験では土壌の流出も減少した。"
+          ],
+          [
+            "根粒菌による窒素固定",
+            "根にできるこぶ状の器官を根粒という。内部に共生する細菌は、空気中の窒素を植物が利用できる形に変える。"
+          ]
+        ],
+        "note": [
+          "苗の窒素のうち空気に由来する割合",
+          "現地の土で約10％、窒素の添加量が異なる２種類の砂でともに約40％。条件によって推定値は変わる。〔資料４〕"
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Orwa ほか（2009）｜ Agroforestree Database 4.0",
+        "https://apps.worldagroforestry.org/treedb/AFTPDFS/Inga_edulis.PDF",
+        "形態、分布、種子の寿命と発芽、動物、農園での用途。１ページ目にはイキトスの道端で売られている実の写真もある。"
+      ],
+      [
+        "Ken Fern ｜ Useful Tropical Plants",
+        "https://tropical.theferns.info/viewtropical.php?id=Inga+edulis",
+        "果肉の香りと質感。Edible Uses の項。"
+      ],
+      [
+        "James A. Duke ｜ Inga edulis Mart.",
+        "https://hort.purdue.edu/newcrop/duke_energy/Inga_edulis.html",
+        "果肉の利用、コーヒーやカカオ栽培における日陰樹の役割。"
+      ],
+      [
+        "Leblanc ほか（2005）｜ Plant and Soil 275, 123–133",
+        "https://doi.org/10.1007/s11104-005-0808-8",
+        "根粒菌との共生を調べた研究。本文では Vochysia guatemalensis を比較対象にした推定値を紹介した。"
+      ]
+    ]
+  },
+  "08": {
+    "name": "ジャボチカバ",
+    "latin": "Plinia cauliflora",
+    "family": "フトモモ科 プリニア属",
+    "origin": "ブラジル南東部など",
+    "seasonLabel": "結実期",
+    "season": "地域や品種により年に数回",
+    "photo": "008-a",
+    "source": "https://commons.wikimedia.org/wiki/File:Jabuticaba_fruto.jpg",
+    "license": "by/3.0",
+    "caption": "枝に直接ついた、光沢のある濃紫色の果実。",
+    "author": "Alexandre Campolina (Campola)",
+    "summary": "枝葉の奥をのぞくと、太い幹に黒紫色の実が並ぶ。ジャボチカバは古い枝や幹の表面に花を咲かせ、同じ場所で果実を育てる。実の直径は数センチほど。手の届く高さの幹にも熟した実がつく。",
+    "chapters": [
+      {
+        "title": "幹に咲く花",
+        "images": [
+          {
+            "photo": "008-b",
+            "source": "https://commons.wikimedia.org/wiki/File:Flor_da_jabuticaba.jpg",
+            "license": "by-sa/4.0",
+            "caption": "花の時期。樹皮に沿って白い花が密集する。",
+            "author": "Filipo Tardim"
+          }
+        ],
+        "sections": [
+          [
+            "幹生花（かんせいか）",
+            "太い幹や古い枝から直接花を出す性質を幹生花という。ジャボチカバの花にも短い柄があるが、つぼみは樹皮にほとんど接した位置で開く。花が散って果実が膨らむと、丸い実が幹に埋め込まれたように見える。"
+          ],
+          [
+            "白く見える部分",
+            "花には白い花弁が４枚ある。花の中心からは長さ約４ミリに達するおしべが多数伸びる。モートンの果樹誌では１花につき約60本と記載されている。近くから見ると、隣り合う花のおしべが重なっている。"
+          ]
+        ]
+      },
+      {
+        "title": "果皮と果肉",
+        "facts": [
+          [
+            "現地名",
+            "jabuticaba（ポルトガル語）"
+          ],
+          [
+            "樹高",
+            "約12 mに達する"
+          ],
+          [
+            "果肉",
+            "半透明の白色、ゼリー状"
+          ],
+          [
+            "利用",
+            "生食、ゼリーなど"
+          ]
+        ],
+        "sections": [
+          [
+            "皮の内と外で異なる味",
+            "つやの強い果皮には弾力があり、酸味や渋みを感じることがある。皮が裂けると、果汁を多く含んだ白い果肉が、種子を包んだまま滑り出す。甘酸っぱい風味はブドウにたとえられる。"
+          ],
+          [
+            "同じ名前で売られる近縁種",
+            "ジャボチカバという名は、果実のよく似た近縁種にも使われる。古い園芸資料には Myrciaria cauliflora という学名が現れる。産地ごとの果実の大きさや味を比較するときには、資料が扱う種類の違いにも注意が必要になる。"
+          ]
+        ]
+      },
+      {
+        "title": "実を結ぶまで",
+        "images": [
+          {
+            "photo": "008-c",
+            "source": "https://commons.wikimedia.org/wiki/File:Jabuticaba_%28do_tupi_%C3%AEabotikaba%2C_%27gordura_de_jabuti%27%29_07.jpg",
+            "license": "by-sa/4.0",
+            "caption": "木の下から見上げた様子。太い枝の下面まで実が並ぶ。",
+            "author": "Bageense"
+          }
+        ],
+        "sections": [
+          [
+            "最初の収穫と、次の収穫",
+            "種から育てると、最初の結実まで８〜15年を要する例がある。一方、花をつけるようになった木では、開花後１〜３か月で果実が育つ。乾季にも十分な水が得られる環境では、年に何度も収穫できることがある。"
+          ],
+          [
+            "幹を包む新聞紙",
+            "ブラジルでは鳥に食べられるのを防ぐため、実の集まりごとに新聞紙を二重に巻き、上端を結ぶ方法が記録されている。風の強い場所では下端も結ぶ。幹に沿って実る果樹ならではの、収穫前の光景である。"
+          ],
+          [
+            "市場までの短い時間",
+            "果皮は輸送中の軽い衝撃には比較的強いが、収穫後に常温に置くと発酵が早く進む。生果が傷む前に食べるほか、果汁を使ってゼリーにも加工される。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "J. F. Morton（1987）｜Jaboticabas, Fruits of Warm Climates, pp. 371–374",
+        "https://hort.purdue.edu/newcrop/morton/jaboticabas.html",
+        "近縁種を含む花と果実の形態、栽培・収穫の記録。"
+      ],
+      [
+        "Encyclopaedia Britannica ｜ Jaboticaba",
+        "https://www.britannica.com/plant/jaboticaba",
+        "分類、原産地、果肉の特徴と利用。"
+      ]
+    ]
   }
 }
