@@ -1,0 +1,142 @@
+{
+  "01": {
+    "name": "バナナ",
+    "latin": "Musa × paradisiaca",
+    "family": "バショウ科 バショウ属",
+    "origin": "東南アジア周辺",
+    "season": "通年",
+    "photo": "Banana-Single",
+    "author": "Evan-Amos",
+    "license": "by-sa/3.0",
+    "sections": [
+      [
+        "木のような大きな草",
+        "幹に見える部分は、葉の根元が何重にも重なったもの。実をつけた茎は枯れ、根元から新しい芽が育ちます。"
+      ]
+    ],
+    "sources": [
+      [
+        "Encyclopaedia Britannica — Banana",
+        "https://www.britannica.com/plant/banana"
+      ]
+    ]
+  },
+  "02": {
+    "name": "キウイフルーツ",
+    "latin": "Actinidia deliciosa",
+    "family": "マタタビ科 マタタビ属",
+    "origin": "中国",
+    "season": "冬〜春",
+    "photo": "Kiwi_aka",
+    "author": "André Karwath aka Aka",
+    "license": "by-sa/2.5",
+    "sections": [
+      [
+        "断面に広がる放射模様",
+        "果肉の中心から外側へ伸びる白い筋。その間に小さな黒い種子が並びます。つるを伸ばして育つ植物です。"
+      ]
+    ],
+    "sources": [
+      [
+        "Encyclopaedia Britannica — Kiwi",
+        "https://www.britannica.com/plant/kiwi-fruit"
+      ]
+    ]
+  },
+  "03": {
+    "name": "レモン",
+    "latin": "Citrus × limon",
+    "family": "ミカン科 ミカン属",
+    "origin": "南アジア周辺",
+    "season": "冬〜春",
+    "photo": "Lemon-Whole-Split",
+    "author": "Evan-Amos",
+    "license": "public domain",
+    "sections": [
+      [
+        "香りを閉じ込める皮",
+        "黄色い皮の表面には油胞と呼ばれる小さな袋が並びます。皮をひねると袋が破れ、香りの成分を含んだ油が飛び散ります。"
+      ]
+    ],
+    "sources": [
+      [
+        "Encyclopaedia Britannica — Lemon",
+        "https://www.britannica.com/plant/lemon"
+      ]
+    ]
+  },
+  "04": {
+    "name": "リンゴ",
+    "latin": "Malus domestica",
+    "family": "バラ科 リンゴ属",
+    "origin": "中央アジア",
+    "season": "秋〜冬",
+    "photo": "Red_Apple",
+    "author": "Abhijit Tembhekar",
+    "license": "by/2.0",
+    "sections": [
+      [
+        "横に切ると見える星",
+        "リンゴを横に切ると、中心に星のような模様が現れます。種子を包む部屋がふつう五つ、輪になって並んでいるためです。"
+      ]
+    ],
+    "sources": [
+      [
+        "Encyclopaedia Britannica — Apple",
+        "https://www.britannica.com/plant/apple"
+      ]
+    ]
+  },
+  "05": {
+    "name": "オレンジ",
+    "latin": "Citrus × sinensis",
+    "family": "ミカン科 ミカン属",
+    "origin": "中国南部周辺",
+    "season": "冬〜春",
+    "photo": "Orange-Fruit-Pieces",
+    "author": "Evan-Amos",
+    "license": "by-sa/3.0",
+    "sections": [
+      [
+        "果汁を包む小さな袋",
+        "房を開くと、細長い粒がぎっしりと並んでいます。一粒ずつが果汁を蓄える袋で、砂じょうと呼ばれます。"
+      ]
+    ],
+    "sources": [
+      [
+        "Encyclopaedia Britannica — Orange",
+        "https://www.britannica.com/plant/orange-fruit"
+      ]
+    ]
+  },
+  "06": {
+    "name": "セイヨウナシ",
+    "latin": "Pyrus communis",
+    "family": "バラ科 ナシ属",
+    "origin": "ヨーロッパ〜西アジア",
+    "season": "秋〜冬（10月〜12月）",
+    "photo": "Pear_DS",
+    "author": "Augustus Binu",
+    "license": "by-sa/3.0",
+    "sections": [
+      [
+        "追熟が生む、とろける食感",
+        "セイヨウナシは、ヨーロッパから西アジアにかけての地域を原産とするバラ科の果物です。ふっくらと丸い下部から、果柄に向かってゆるやかに細くなる姿が特徴です。"
+      ],
+      [
+        "収穫してからが食べごろへの道のり",
+        "多くの品種は、まだ硬いうちに収穫します。収穫後に追熟が進むと、果肉の細胞どうしをつなぐペクチンが変化し、なめらかな舌ざわりと豊かな香りが生まれます。"
+      ],
+      [
+        "日本で親しまれる洋梨",
+        "フランス生まれのラ・フランスは、山形県を代表する品種の一つです。皮の色だけでは熟し具合がわかりにくく、軸の周りの柔らかさが食べごろの手がかりになります。"
+      ]
+    ],
+    "sources": [
+      [
+        "Encyclopaedia Britannica — Pear",
+        "https://www.britannica.com/plant/pear"
+      ]
+    ]
+  }
+}
