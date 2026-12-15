@@ -103,7 +103,7 @@ function detail(id,today,issues){
  const a=articles[id],i=ids.indexOf(id)
  if(!prefs.read.includes(id)){prefs.read.push(id);save()}
  main.innerHTML=`${today?'':'<a class="back" href="#book">← 図鑑に戻る</a>'}
- <div class="hero ${a.chapters?'feature':''}">
+ <div class="hero ${a.chapters?'feature':''}${a.studio?' studio':''}">
  <figure><img src="${photo(a)}" alt="${a.caption||a.name}"><figcaption>${a.caption||("Fig. "+num(i)+"　 "+a.latin)}</figcaption></figure>
  <div class="info"><div class="meta"><b>No. ${num(i)}</b><span>${date(i)}</span></div>
  <h1>${a.name}</h1><i lang="la">${a.latin} ${a.authority||""}</i>

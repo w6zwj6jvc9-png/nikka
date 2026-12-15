@@ -110,8 +110,9 @@ section{margin:28px auto}
 
 /* 写真と目次のある図鑑記事 */
 .feature h1{font-size:min(2.15rem,3vw);letter-spacing:.01em}
-.feature figure img,.plates img{display:block;height:auto;transform:none;filter:none;mix-blend-mode:normal}
+.feature:not(.studio) figure img,.plates img{display:block;height:auto;transform:none;filter:none;mix-blend-mode:normal}
 .feature figcaption,.plates figcaption{display:block;font:normal .8rem/1.7 sans-serif;letter-spacing:.015em;margin:9px 0 0;text-align:left}
+.studio figcaption{text-align:center}
 .summary{margin:20px 0;font-family:var(--serif);font-size:1.08rem}
 .contents{display:flex;flex-wrap:wrap;border-block:1px solid var(--line);padding:7px 0;justify-content:space-between}
 .contents button,.chapter button{border:none;padding:8px;font-size:.86rem}

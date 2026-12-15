@@ -27,6 +27,25 @@ with sync_playwright() as p:
   t.set_viewport_size({'width':w,'height':900})
   t.screenshot(path='/tmp/t%d.png'%w)
   assert t.evaluate('document.documentElement.scrollWidth<=innerWidth')
+ # 初期の図鑑記事でも目次・挿図・全文共有を使える
+ for key in config['order'][:6]:
+  a=data[key]
+  t.evaluate('(id)=>location.hash=id',key)
+  t.wait_for_function("name=>document.querySelector('main h1')?.textContent===name",arg=a['name'])
+  t.wait_for_function("()=>[...document.querySelectorAll('main img')].every(i=>i.naturalWidth>0)")
+  assert t.locator('.plates img').count()>=1 and t.locator('.chapter').count()==len(a['chapters'])
+  for w in (320,390,768,1366):
+   t.set_viewport_size(dict(width=w,height=900))
+   assert t.evaluate('document.documentElement.scrollWidth<=innerWidth')
+  t.click('.contents button:first-child')
+  assert t.locator('.chapter:focus').count()==1
+  t.click('#share');t.click('#copy')
+  copied=t.evaluate('navigator.clipboard.readText()')
+  assert all(ch['sections'][-1][-1] in copied for ch in a['chapters'])
+  assert all(src[1] in copied for src in a['sources'])
+  t.click('.close')
+ t.click('nav [href="#today"]')
+ t.wait_for_selector('main h1:text-is("アイスクリームビーン")')
  # 特集は日刊の件数に含めず、過去記事と相互に移動できる
  assert not t.locator('.issue-link').count()
  t.click('nav [href="#weekly"]')

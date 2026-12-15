@@ -1,4 +1,4 @@
-const revision='1e60822b11c93cb69d68'
+const revision='a4b610130db445deac0b'
 const prefix='nikka-'+self.registration.scope+'-'
 const cacheName=prefix+revision
 const images=prefix+'photos'
