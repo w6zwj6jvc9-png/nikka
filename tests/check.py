@@ -28,7 +28,8 @@ with sync_playwright() as p:
   t.screenshot(path='/tmp/t%d.png'%w)
   assert t.evaluate('document.documentElement.scrollWidth<=innerWidth')
  # 特集は日刊の件数に含めず、過去記事と相互に移動できる
- t.click('.issue-link')
+ assert not t.locator('.issue-link').count()
+ t.click('nav [href="#weekly"]')
  t.wait_for_selector('.weekly')
  for w in (320,390,768,1366):
   t.set_viewport_size(dict(width=w,height=900))
@@ -39,8 +40,11 @@ with sync_playwright() as p:
  t.click('.related a:first-child')
  t.wait_for_selector('.hero')
  assert t.locator('h1').inner_text()=='リンゴ'
- t.click('nav [href="#book"]')
- t.click('.archive summary')
+ assert t.locator('article > :last-child .issue-link').count()==1
+ t.click('.issue-link')
+ t.wait_for_selector('.weekly')
+ assert t.locator('nav [aria-current=page]').inner_text()=='特集'
+ t.click('.issue-top a')
  t.click('.archive a')
  t.wait_for_selector('.weekly')
  t.click('nav [href="#today"]')
@@ -55,6 +59,7 @@ with sync_playwright() as p:
  t.evaluate('(id)=>location.hash=id',tomorrow)
  t.wait_for_selector('.grid')
  assert t.locator('.grid a').count()==7 and data[tomorrow]['name'] not in t.inner_text('body')
+ assert not t.locator('.archive').count()
  t.fill('input','バラ科');assert t.locator('.grid a').count()==2
  t.fill('input','インガ属')
  t.click('.tools button');assert t.locator('.grid a').count()==1
@@ -71,7 +76,8 @@ with sync_playwright() as p:
  t.reload()
  t.wait_for_selector('.chapter')
  assert t.evaluate("Array.from(document.querySelectorAll('main img')).filter(i=>i.naturalWidth).length===5")
- t.click('.issue-link')
+ assert not t.locator('.issue-link').count()
+ t.click('nav [href="#weekly"]')
  t.reload()
  t.wait_for_selector('.weekly')
  t.click('nav [href="#today"]')
@@ -114,8 +120,8 @@ with sync_playwright() as p:
  v.route('**/schedule.json',lambda r:r.fulfill(json=schedule))
  v.route('**/weekly.json',lambda r:r.fulfill(json=issues))
  v.goto('http://127.0.0.1:4173/nikka/#weekly-01')
- v.wait_for_selector('.grid')
- assert not v.locator('.archive').count()
+ v.wait_for_selector('.archive')
+ assert not v.locator('.archive a').count()
  v.clock.fast_forward(65000)
  v.wait_for_selector('.weekly')
  v.evaluate("location.hash='weekly-02'")
@@ -140,4 +146,7 @@ with sync_playwright() as p:
  c.set_offline(True)
  t.reload()
  t.wait_for_selector('h1:text("更新確認")')
+ v.click('nav [href="#weekly"]')
+ v.wait_for_selector('.weekly')
+ assert v.locator('h1').inner_text()=='翌週の特集'
  print('PASS')

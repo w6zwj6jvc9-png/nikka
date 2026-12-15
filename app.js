@@ -1,6 +1,8 @@
 const $=s=>document.querySelector(s)
 const paths={
 today:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0',
+weekly:'M6 3h15v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7h3m0-4v16a2 2 0 0 1-2 2M10 7h7M10 11h7M10 15h4',
+list:'M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11',
 book:'M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14',
 settings:'M10 2h4l.7 2.6 2 .9 2.5-1.1 2 3.5-2 2.1v4l2 2-2 3.5-2.5-1-2 .9L14 22h-4l-.7-2.6-2-.9-2.5 1-2-3.5 2-2v-4l-2-2.1 2-3.5 2.5 1.1 2-.9zM15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0',
 star:'M6 3h12v18l-6-4-6 4z',
@@ -10,7 +12,7 @@ pin:'M12 22S4 14 4 10a8 8 0 1 1 16 0q0 4-8 12M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0'
 date:'M3 5h18v16H3zM7 3v4m10-4v4M3 10h18',
 search:'M20 20l-5-5M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0'}
 const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[k]}"/></svg>`
-const tabs={today:'今日',book:'図鑑',settings:'設定'}
+const tabs={today:'今日',book:'図鑑',weekly:'特集',settings:'設定'}
 $('nav').innerHTML=Object.entries(tabs).map(([k,v])=>`<a href="#${k}">${icon(k)}${v}</a>`).join('')
 const main=$('main'), modal=$('dialog')
 const load=async file=>{
@@ -46,16 +48,18 @@ function render(){
  current=day()
  ids=plan.order.slice(0,Math.max(0,current-start+1))
  const route=location.hash.slice(1)||'today'
- const tab=Object.hasOwn(tabs,route)?route:'book'
+ const isWeekly=route==='weekly'||route==='archive'||route.startsWith('weekly-')
+ const tab=isWeekly?'weekly':Object.hasOwn(tabs,route)?route:'book'
  for(const a of document.links) if(a.closest('nav')) a.setAttribute('aria-current',a.hash==='#'+tab?'page':'false')
  const issues=releasedIssues()
- const issue=issues.find(item=>route==='weekly-'+item.key)
+ const issue=route==='weekly'?issues[0]:issues.find(item=>route==='weekly-'+item.key)
  if(issue) showIssue(issue)
+ else if(isWeekly) showArchive(issues)
  else if(route==='settings') settings()
- else if(route==='today'&&ids.length) detail(ids.at(-1),true)
- else if(ids.includes(route)) detail(route,false)
+ else if(route==='today'&&ids.length) detail(ids.at(-1),true,issues)
+ else if(ids.includes(route)) detail(route,false,issues)
  else if(route==='today') main.innerHTML='<section>最初の公開日をお待ちください。</section>'
- else book(issues)
+ else book()
 }
 const seasonName=a=>a.seasonLabel||'旬'
 const pictures=a=>[a,...(a.chapters||[]).flatMap(ch=>ch.images||[])]
@@ -95,7 +99,7 @@ function fullText(a,i){
   '写真',...pictures(a).map(pic=>[pic.caption,credit(pic),source(pic),license(pic)].filter(Boolean).join('\n')))
  return text.filter(Boolean).join('\n\n')
 }
-function detail(id,today){
+function detail(id,today,issues){
  const a=articles[id],i=ids.indexOf(id)
  if(!prefs.read.includes(id)){prefs.read.push(id);save()}
  main.innerHTML=`${today?'':'<a class="back" href="#book">← 図鑑に戻る</a>'}
@@ -106,8 +110,6 @@ function detail(id,today){
  <dl>${[['leaf','分類',a.family],['pin','原産地',a.origin],['date',seasonName(a),a.season]].map(([k,l,v])=>`<div><dt>${icon(k)}${l}</dt><dd>${v}</dd></div>`).join('')}</dl>
  <div class="actions"><button id="star">${icon('star')}お気に入り</button><button id="share">${icon('share')}共有</button></div></div></div>
  <article>${content(a)}${references(a)}</article>`
- const related=releasedIssues().filter(issue=>today||issue.fruits.includes(id))
- if(related.length) $('article').insertAdjacentHTML('afterbegin',related.slice(0,1).map(issueLink).join(''))
  const targets=main.querySelectorAll('.chapter,article footer')
  for(const b of main.querySelectorAll('[data-jump]')) b.onclick=()=>{
   const el=b.dataset.jump==='toc'?$('.contents'):targets[b.dataset.jump]
@@ -125,6 +127,10 @@ function detail(id,today){
   $('article').insertAdjacentHTML('beforeend',`<div class="actions end"><button id="return">目次に戻る ↑</button><button id="again">${icon('share')}共有</button></div>`)
   $('#return').onclick=()=>$('.contents').scrollIntoView()
   $('#again').onclick=$('#share').onclick
+ }
+ const related=issues.filter(issue=>issue.fruits.includes(id))
+ if(related.length){
+  $('article').insertAdjacentHTML('beforeend',`<aside class="more-issues"><h3>この果物が登場する特集</h3>${related.map(issueLink).join('')}</aside>`)
  }
 }
 // 日刊とは別の通し番号を使い、掲載日の前日までに登場した果物だけを参照する。
@@ -144,6 +150,11 @@ function issueLink(issue){
  return `<a class="issue-link" href="#weekly-${issue.key}">
  <span>週刊特集　${num(issue.index)}</span><b>${issue.title}</b><span aria-hidden="true">→</span></a>`
 }
+function showArchive(issues){
+ main.innerHTML=`<section class="archive"><h1>週刊特集</h1>
+ ${issues.length?issues.map(issueLink).join(''):'<p>公開済みの特集はありません。</p>'}
+ </section>`
+}
 function showIssue(issue){
  const fruits=issue.fruits.map(id=>articles[id])
  const heading='週刊特集　'+num(issue.index)+'　／　'+date(issue.offset)
@@ -152,8 +163,8 @@ function showIssue(issue){
   return `<a href="#${id}"><img src="${photo(a)}" alt=""><b>${a.name} ↗</b><i>${a.latin}</i></a>`
  }).join('')
  main.innerHTML=`<section class="weekly">
- <a class="back" href="#book">← 図鑑・特集一覧</a>
- <div class="issue-label">${heading}</div>
+ <div class="issue-top"><span class="issue-label">${heading}</span>
+ <a href="#archive">${icon('list')}特集一覧</a></div>
  <h1>${issue.title}</h1>
  <div class="related">${related}</div>
  <p class="summary">${issue.summary}</p>
@@ -163,7 +174,7 @@ function showIssue(issue){
  <textarea hidden readonly aria-label="特集全文"></textarea>
  <footer><h3>出典・参考資料</h3><ol>${issue.sources.map(([l,u])=>`<li><a href="${u}">${l} ↗</a></li>`).join('')}</ol>
  <h3>写真</h3>${fruits.map(a=>`<p>${a.name}　<a href="${source(a)}">${credit(a)}</a>（縮小・圧縮） <a href="${license(a)}">利用条件 ↗</a></p>`).join('')}</footer>
- <a class="back" href="#book">← 図鑑・特集一覧</a></article></section>`
+ <a class="back" href="#archive">特集一覧へ →</a></article></section>`
  $('#issue-copy').onclick=async e=>{
   const button=e.currentTarget
   const text=[heading,issue.title,fruits.map(a=>a.name+'（'+a.latin+'）').join('、'),issue.summary,
@@ -182,9 +193,8 @@ function showIssue(issue){
   }
  }
 }
-function book(issues){
- const archive=issues.length?`<details class="archive"><summary>週刊特集　${issues.length}件</summary>${issues.map(issueLink).join('')}</details>`:''
- main.innerHTML=`<section><h1>図鑑</h1>${archive}<div class="tools"><label>${icon('search')}<input type="search" placeholder="名前・学名・分類で検索" aria-label="検索"></label><button aria-pressed="${onlyStars}">${icon('star')}お気に入り</button></div><p id="count"></p><div class="grid"></div></section>`
+function book(){
+ main.innerHTML=`<section><h1>図鑑</h1><div class="tools"><label>${icon('search')}<input type="search" placeholder="名前・学名・分類で検索" aria-label="検索"></label><button aria-pressed="${onlyStars}">${icon('star')}お気に入り</button></div><p id="count"></p><div class="grid"></div></section>`
  const input=$('input'),toggle=$('.tools button')
  input.value=query
  const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96))
