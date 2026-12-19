@@ -1566,5 +1566,123 @@
         "起源と伝播、タヒチからカリブ海への二度の航海。"
       ]
     ]
+  },
+  "14": {
+    "name": "チェリモヤ",
+    "latin": "Annona cherimola",
+    "authority": "Mill.",
+    "family": "バンレイシ科 バンレイシ属",
+    "origin": "熱帯アメリカの高地",
+    "seasonLabel": "成熟期",
+    "season": "10〜５月（カリフォルニア州の例）",
+    "photo": "014a",
+    "caption": "スペイン産のチェリモヤ。果皮には指で押したようなくぼみが並び、白い果肉の中に黒い種子が散らばる。",
+    "author": "Ivar Leidus",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chirimoya_fruit.jpg",
+    "summary": "チェリモヤの花は、開きかけの頃に花粉を受け取り、すっかり開いた頃に花粉を放つ。一つの花が二つの役目を時間差で担うため、果樹園では開き具合の違う花を選び、筆で花粉を運ぶ。",
+    "chapters": [
+      {
+        "title": "一本の枝で進む花の時計",
+        "images": [
+          {
+            "photo": "014b",
+            "caption": "枝の側面についたつぼみ。細長く先のとがった花弁が、互いに合わさっている。",
+            "author": "Marcelo RosaMelo",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cherimoya_flower_buds_01.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "外に３枚、内に３枚",
+            "短い毛の生えた柄に、香りのある花が一つ、または２〜３個まとまってつく。外側の３枚の花弁は厚く、緑がかった褐色で、表面に細かい毛がある。その内側には、ずっと小さな淡い桃色の花弁が３枚隠れている。"
+          ],
+          [
+            "先に働くめしべ",
+            "カリフォルニアの栽培資料によると、開花期間はおよそ２日。初めの約36時間はめしべが先に成熟する雌性期で、花弁の間はまだ狭い。その後、おしべが花粉を放つ雄性期に移る頃には、同じ花のめしべは花粉を受け取りにくくなっている。"
+          ],
+          [
+            "果樹園を巡る筆",
+            "夕方、よく開いた花の内側を小筆でなぞると、褐色を帯びた葯（やく）から白い花粉が落ちる。栽培者はその花粉を半開きの別の花へ移す。柱頭と呼ばれるめしべの先が白く、粘り気を帯びているのが受粉の適期にあたる。"
+          ]
+        ]
+      },
+      {
+        "title": "果皮に並ぶ指の跡",
+        "images": [
+          {
+            "photo": "014c",
+            "caption": "果肉を取り除いた種子。豆のような輪郭で、黒く硬い表面には光沢がある。",
+            "author": "Jacopo Werther",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Annona_cherimola_seeds_-_(2).jpg"
+          }
+        ],
+        "facts": [
+          [
+            "Lisa",
+            "表面がほぼ滑らか"
+          ],
+          [
+            "Impresa",
+            "指で押したようなくぼみが並ぶ"
+          ],
+          [
+            "Umbonada",
+            "丸みのある突起が並ぶ"
+          ]
+        ],
+        "sections": [
+          [
+            "起伏で見分ける",
+            "ペルーには、果皮の凹凸の違いを手がかりに実を分ける呼び名がある。上の３型のほかに、肉厚の突起が伸びるものや、円すい形の突起の先がさらにいぼ状に盛り上がるものも記録されている。"
+          ],
+          [
+            "一つの花からいくつもの区画",
+            "チェリモヤは一つの花にある多数の心皮が集まって育つ集合果。種子を包む心皮は、花の中心でらせん状に並ぶ。実を切ると、白い果肉の一つひとつの区画に種子が一粒ずつ収まる。果肉はみずみずしく、甘みの中にほのかな酸味がある。"
+          ]
+        ]
+      },
+      {
+        "title": "高地の果樹と収穫",
+        "images": [
+          {
+            "photo": "014d",
+            "caption": "スペイン南部、アンダルシア地方のチェリモヤ園。山を背に、樹冠の低い木が列をなす。",
+            "author": "Hannes Grobe",
+            "license": "by-sa/2.5",
+            "source": "https://commons.wikimedia.org/wiki/File:Cherimoya_plantage_hg.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "アンデスの谷の気温",
+            "コロンビアとエクアドルでは、標高1,400〜2,000メートル、気温が17〜20℃ほどの場所での生育が記録されている。熱帯でも暑い低地にはあまり適さず、カリフォルニア州南部では海岸に近い丘陵地でよく育つ。"
+          ],
+          [
+            "緑が淡くなる頃",
+            "実が成熟すると皮は淡い緑色からクリーム色を帯びた黄色に変わる。涼しい時期にはこの変化が目立ちにくい。樹上に長く置くと割れることがあるため、硬いうちに柄を切り、収穫後に室温で軟らかくなるのを待つ。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "California Rare Fruit Growers ｜ Cherimoya",
+        "https://crfg.org/homepage/library/fruitfacts/cherimoya/",
+        "開花の２段階、人工授粉、心皮の配列とカリフォルニアでの収穫。"
+      ],
+      [
+        "J. F. Morton（1987）｜Cherimoya, Fruits of Warm Climates, pp. 65–69",
+        "https://hort.purdue.edu/newcrop/morton/cherimoya.html",
+        "ペルーでの果皮の分類、柱頭の特徴、生育地の標高と気温。"
+      ],
+      [
+        "Encyclopaedia Britannica ｜ Cherimoya",
+        "https://www.britannica.com/plant/cherimoya",
+        "原産地域、果肉と種子、果樹園での樹形。"
+      ]
+    ]
   }
 }
