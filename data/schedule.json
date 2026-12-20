@@ -21,7 +21,8 @@
     "firstDay": 7,
     "secondDay": 11,
     "order": [
-      "01"
+      "01",
+      "02"
     ]
   }
 }
