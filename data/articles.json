@@ -1798,5 +1798,109 @@
         "英語名の語源とアラビア語の意味。"
       ]
     ]
+  },
+  "16": {
+    "name": "スターアップル",
+    "latin": "Chrysophyllum cainito",
+    "authority": "L.",
+    "family": "アカテツ科 クリソフィルム属",
+    "origin": "熱帯アメリカ（詳しい自生域には諸説）",
+    "seasonLabel": "成熟期",
+    "season": "４〜５月（西インド諸島の例）",
+    "photo": "016a",
+    "caption": "赤紫色に色づいた果実。果柄の周りには黄緑色の部分が残っている。",
+    "author": "Alexcooper1",
+    "license": "by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Star_Apple_(Kaimito).jpg",
+    "summary": "スターアップルの英語名は果実を横切りにすると現れる星に、学名の属名は葉の裏に広がる金色に由来する。実を割る前と後で、この木を見分ける手がかりが一つずつある。",
+    "chapters": [
+      {
+        "title": "横に切ると現れる星",
+        "images": [
+          {
+            "photo": "016b",
+            "caption": "紫色の果実を開いたところ。中心から外に向かって白い筋が伸び、半透明の部分に褐色の種子が見える。",
+            "author": "gérard from Nouméa, (Nouvelle-Calédonie)",
+            "license": "by-sa/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pomme_%C3%A9toile_~_star_apple_or_milk_fruit_(43376805950).jpg"
+          }
+        ],
+        "sections": [
+          [
+            "星を描く小部屋",
+            "直径５〜10センチほどの果実を、柄に対して直角に切ると、中心から放射状に小部屋が並ぶ。ゼリーのような質感で、周りの白い果肉よりも光を通す。モートンの果樹誌には、一つの実に６〜11の部屋があると記されている。"
+          ],
+          [
+            "種子の数と星の形",
+            "小部屋の一つひとつに種子が一粒ずつ入る余地がある。種子が育たず空のままの部屋も多く、星の先が八つに分かれていても、入っている種子は３〜５粒ということがある。十分に育った種子は長さ約２センチで、平たい楕円形をしている。"
+          ],
+          [
+            "果皮のすぐ内側",
+            "外から中心へ向かうと、果肉の質感が変わる。硬い皮のすぐ内側には、水分が少なく、細かい粒を感じる層がある。さらに内側の軟らかい果肉は乳白色で、甘みがある。"
+          ]
+        ]
+      },
+      {
+        "title": "葉の裏の金色",
+        "images": [
+          {
+            "photo": "016c",
+            "caption": "葉の裏面。金褐色や銀白色の地に、中央の太い葉脈が浮かび上がる。",
+            "author": "Zuhairali",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Star_apple_golden_leaf_.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "光沢をつくる毛",
+            "楕円形の葉が枝に一枚ずつ互い違いにつく。葉の表は濃い緑色で滑らかだが、裏には絹糸のような細い毛が密生する。若葉の頃は銀色に見え、葉が成熟すると金褐色の光沢を帯びる。"
+          ],
+          [
+            "金と葉を組み合わせた名",
+            "属名 Chrysophyllum は、ギリシャ語で「金」と「葉」を意味する語を組み合わせたもの。英語にも golden leaf という呼び名がある。葉の付け根には小さな花が集まって咲き、筒状の花冠の先がふつう五つに分かれる。"
+          ]
+        ]
+      },
+      {
+        "title": "緑のまま熟す実",
+        "images": [
+          {
+            "photo": "016d",
+            "caption": "インドネシアの東ジャワ州ルマジャンで撮影された複数の品種。緑と赤紫の実、縦に切った果実、取り出した種子。",
+            "author": "W.A. Djatmiko",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Chryso_caini_071010-0476_jtg.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "木に残る完熟果",
+            "皮の色には大きく分けて紫色と緑色の二つの型があり、緑色のまま食べ頃を迎えるものもある。熟しても自然には落ちにくい。表面のつやが鈍り、わずかにしわが寄って、指に少し軟らかく感じられる頃に柄を切って収穫する。"
+          ],
+          [
+            "ジャマイカの「マトリモニー」",
+            "果皮には粘りのある苦い乳液が含まれる。熟した実は冷やして半分に切り、皮を残して中の果肉をスプーンですくう。ジャマイカには甘い果肉に酸味の強いオレンジの果汁を合わせる食べ方があり、英語で「結婚」を意味する matrimony と呼ばれる。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "J. F. Morton（1987）｜Star Apple, Fruits of Warm Climates, pp. 408–410",
+        "https://hort.purdue.edu/newcrop/morton/star_apple.html",
+        "果肉の構造、葉の色の変化、収穫の目安とジャマイカの食文化。"
+      ],
+      [
+        "世界アグロフォレストリーセンター ｜ Chrysophyllum cainito（2009年、PDF）",
+        "https://www.worldagroforestry.org/treedb/AFTPDFS/Chrysophyllum_cainito.PDF",
+        "果肉の層、種子の数、属名の由来と西インド諸島の成熟期。"
+      ],
+      [
+        "Encyclopaedia Britannica ｜ Star apple",
+        "https://www.britannica.com/plant/star-apple",
+        "分類、原産地域、英語名と断面の関係。"
+      ]
+    ]
   }
 }
