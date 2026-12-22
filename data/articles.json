@@ -2346,5 +2346,124 @@
         "成熟に要する期間、色の変化と収穫後のエチレンへの反応。"
       ]
     ]
+  },
+  "21": {
+    "name": "ウチワサボテンの実",
+    "latin": "Opuntia ficus-indica",
+    "authority": "(L.) Mill.",
+    "family": "サボテン科 ウチワサボテン属",
+    "origin": "メキシコ中部が栽培化の中心と推定",
+    "seasonLabel": "収穫期",
+    "season": "８月と９〜12月（シチリア島エトナ山麓）",
+    "photo": "021a",
+    "caption": "ペルーで栽培された品種「Ruby」。花の跡が残る果実と、深紅の果肉に種子が散らばる横断面。",
+    "author": "Ivar Leidus",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barbary_Fig_Ruby.jpg",
+    "summary": "シチリア島のエトナ山麓では、ウチワサボテンが最初につけた花や小さな実の大半を摘み取る。そのあとにもう一度咲く花が、秋から冬に収穫する大ぶりの実をつける。",
+    "chapters": [
+      {
+        "title": "二度の開花、二つの収穫期",
+        "images": [
+          {
+            "photo": "021b",
+            "caption": "平たい茎の縁に並ぶ黄色い花と、花の名残を先端につけた緑色の実。インドのセカンダラーバードで撮影。",
+            "author": "J.M.Garg",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Opuntia_ficus-indica_(Indian_Fig)_flowering_at_Secunderabad,_AP_W_IMG_6673.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "初夏の摘み取り",
+            "イタリアの原産地呼称保護を受ける「フィーコディンディア・デッレトナ」の産地では、５月末から６月前半にかけて花と幼果を摘み、次の開花を促す。この作業を現地ではスコッツォラトゥーラ（scozzolatura）と呼ぶ。"
+          ],
+          [
+            "８月の実と秋の実",
+            "最初の花から育った小ぶりの実はアゴスターニ（Agostani）と呼ばれ、８月の第２週に手で摘む。二度目の花から育つスコッツォラーティ（Scozzolati）はそれより大きく、収穫期は９月から12月に及ぶ。"
+          ]
+        ]
+      },
+      {
+        "title": "果実に残る花の跡",
+        "facts": [
+          [
+            "サングイーニャ（Sanguigna）",
+            "赤い果肉"
+          ],
+          [
+            "スルファリーナ（Surfarina）",
+            "黄色い果肉"
+          ],
+          [
+            "ムスカレッダ（Muscaredda）",
+            "白い果肉"
+          ]
+        ],
+        "sections": [
+          [
+            "くぼみと細いとげ",
+            "卵形の実の先端には、花がついていた場所が丸くくぼんで残る。熟すにつれてこのくぼみが浅くなり、果皮に束になって生えるごく細いとげが抜け落ちる。実の張りや硬さ、果皮の色とともに、収穫時期を見分ける手がかりになる。"
+          ],
+          [
+            "三色の果肉",
+            "エトナ山麓の原産地呼称には、果肉の色が異なる３品種がある。赤い品種は味が濃く、白い品種は繊細な風味をもつ。収穫後は専用の機械に実を通し、毛のついたローラーで表面に残るとげを払い落とす。"
+          ]
+        ]
+      },
+      {
+        "title": "夜のあいだに酸を蓄える茎",
+        "images": [
+          {
+            "photo": "021c",
+            "caption": "うちわ形の茎が何段にも枝分かれした株。インドのセカンダラーバードで撮影。",
+            "author": "J.M.Garg",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Opuntia_ficus-indica_(Indian_Fig)_at_Secunderabad,_AP_W_IMG_6674.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "メキシコでの栽培化",
+            "この種はウチワサボテン属を代表する栽培種で、果実も肉厚の茎も食用になる。核のDNA配列を比較した研究は、メキシコ中南部で木のように育ち、多肉質の実をつける一群と近縁で、栽培化の中心はメキシコ中部だったとする説を支持している。"
+          ],
+          [
+            "夜に開く気孔",
+            "うちわ形をした緑の部分は茎で、水を豊富に含む。気温が下がる夜間に気孔を開くため、水分の損失を抑えながら二酸化炭素を取り込める。炭素はリンゴ酸などの有機酸の形で細胞内の液胞に蓄えられ、夜が更けるにつれて茎の緑の組織は酸性を強める。"
+          ],
+          [
+            "昼に使う炭素",
+            "日中は気孔を閉じ、蓄えた有機酸から二酸化炭素を取り出して光合成に使う。これに伴って組織の酸性は弱まる。昼夜で炭素の取り込みと利用の時間を分けるこの仕組みをCAM型光合成という。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Fondazione Qualivita｜Ficodindia dell’Etna PDO",
+        "https://www.qualigeo.eu/en/product/ficodindia-delletna-pdo/",
+        "産地、摘花と収穫の時期、３品種の果肉と除刺工程"
+      ],
+      [
+        "カリフォルニア大学デービス校｜Cactus (Prickly) Pear",
+        "https://postharvest.ucdavis.edu/produce-facts-sheets/cactus-prickly-pear",
+        "花の跡と細いとげの変化、成熟の指標"
+      ],
+      [
+        "M. P. Griffith（2004）｜The origins of an important cactus crop, Opuntia ficus-indica (Cactaceae): new molecular evidence",
+        "https://europepmc.org/article/MED/21652337",
+        "核DNAに基づく系統解析と栽培化の中心に関する仮説（論文要旨）"
+      ],
+      [
+        "Encyclopaedia Britannica｜Prickly pear",
+        "https://www.britannica.com/plant/prickly-pear",
+        "分類、茎の形と利用、花と果実"
+      ],
+      [
+        "P. S. Nobel／FAO｜Ecophysiology of Opuntia ficus-indica",
+        "https://www.fao.org/4/y2808e/y2808e06.htm",
+        "気孔の開閉、二酸化炭素の固定と有機酸の日変化"
+      ]
+    ]
   }
 }
