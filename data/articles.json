@@ -2224,5 +2224,127 @@
         "花の構造と花粉を運ぶ昆虫。"
       ]
     ]
+  },
+  "20": {
+    "name": "タマリロ",
+    "latin": "Solanum betaceum",
+    "authority": "Cav.",
+    "family": "ナス科 ナス属",
+    "origin": "南米のアンデス地域と推定",
+    "seasonLabel": "出回り期",
+    "season": "３〜10月（ニュージーランド、最盛期は７〜８月）",
+    "photo": "020a",
+    "caption": "赤い果実とその横断面。橙色の果肉の内側に、種子を包む濃い色の部分が左右に分かれている。",
+    "author": "Ivar Leidus",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tamarillos_-_whole_and_halved.jpg",
+    "summary": "タマリロは南米の高地に由来する果物だが、その名が生まれたのはニュージーランド。現地で長く「木のトマト」と呼ばれてきた実に、輸出に向けて新しい名前がついたのは1967年のことだった。",
+    "chapters": [
+      {
+        "title": "「木のトマト」からタマリロへ",
+        "images": [
+          {
+            "photo": "020b",
+            "caption": "長い柄の先にぶら下がる橙色の実。柄の付け根には、花のがくが残っている。",
+            "author": "C T Johansson",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Solanum_betaceum-IMG_0242.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "二つの経路で届いた果樹",
+            "ニュージーランドの生産者団体によると、19世紀末にアジアから持ち込まれたのは、黄色や紫色の実をつける系統だった。1920年代にはオークランドの苗木業者が南米から届いた種子を育て、赤い実をつける系統を作り出した。"
+          ],
+          [
+            "1967年２月１日",
+            "英語の旧称は tree tomato。普通のトマトとの混同を避け、輸出先で親しまれる名前を探していた販売促進団体は、この日に tamarillo を正式に採用した。考案者のＷ・トンプソンは、マオリ語にもスペイン語にも聞こえる響きだと説明したという。"
+          ]
+        ]
+      },
+      {
+        "title": "卵形の実の内と外",
+        "facts": [
+          [
+            "長さ",
+            "約５〜10センチ"
+          ],
+          [
+            "幅",
+            "約４〜５センチ"
+          ],
+          [
+            "開花から収穫適期まで",
+            "21〜24週間（品種・産地による）"
+          ]
+        ],
+        "sections": [
+          [
+            "スプーンの先に触れる二つの層",
+            "実を縦に割ると、中央には長さ方向に伸びた二つの部屋がある。種子を包む部分は軟らかく果汁に富む。スプーンを皮の近くまで入れると、やや硬く、味の穏やかな果肉に当たる。中の種子は平たい円形で、トマトの種子よりも大きく硬い。"
+          ],
+          [
+            "赤、アンバー、ゴールド",
+            "ニュージーランドで流通する赤いタイプは、皮だけでなく種子の周りも深い赤色に染まる。アンバーは金色の皮に赤みが差す小ぶりな実で、３タイプのうち最も甘い。ゴールドは大ぶりで果肉が厚く、甘みの強さは両者の中間にあたる。"
+          ]
+        ]
+      },
+      {
+        "title": "枝先で決まる収穫の時期",
+        "images": [
+          {
+            "photo": "020c",
+            "caption": "淡い桃色の花。先のとがった花冠の裂片が開き、中央には黄色いおしべが集まる。",
+            "author": "Kurt Stüber",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cyphomandra_betacea1.jpg"
+          },
+          {
+            "photo": "020d",
+            "caption": "ドイツのイェーナ植物園で撮影された若い実。緑色の表面に濃い縦じまが走る。",
+            "author": "User:Carstor",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Solanum_betaceum_unripe_fruits.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "新しい枝に咲く花",
+            "高さ３〜５メートルほどに育つ小木で、新しく伸びた枝の先近くに香りのある小さな花が集まる。実のついた枝を残したままにすると、翌年以降、実のなる位置が樹冠の外側に偏る。栽培者は枝を切り戻し、太い枝に近い位置から新しい枝を出させる。"
+          ],
+          [
+            "何度にも分けて摘む理由",
+            "同じ木の実が一斉に熟すとは限らない。収穫の目安は、その品種に特有の赤や黄色が十分に現れた頃。収穫後にエチレンに触れさせても食味は向上しないため、完熟に近づいた実から何度にも分けて摘み取る。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "ニュージーランド・タマリロ生産者協会 ｜ History",
+        "https://www.tamarillo.com/history",
+        "導入の経緯、赤い系統の育成、名称の考案と採用日。"
+      ],
+      [
+        "ニュージーランド・タマリロ生産者協会 ｜ Varieties",
+        "https://www.tamarillo.com/varieties",
+        "３タイプの色、風味と大きさの違い。"
+      ],
+      [
+        "ニュージーランド・タマリロ生産者協会 ｜ Availability",
+        "https://www.tamarillo.com/availability",
+        "現地の流通時期と最盛期。"
+      ],
+      [
+        "J. F. Morton（1987）｜Tree Tomato, Fruits of Warm Climates, pp. 437–440",
+        "https://hort.purdue.edu/newcrop/morton/tree_tomato.html",
+        "花と果実の形態、推定原産地、剪定と収穫の記録。"
+      ],
+      [
+        "カリフォルニア大学デービス校 ｜ Tamarillo",
+        "https://postharvest.ucdavis.edu/produce-facts-sheets/tamarillo",
+        "成熟に要する期間、色の変化と収穫後のエチレンへの反応。"
+      ]
+    ]
   }
 }
