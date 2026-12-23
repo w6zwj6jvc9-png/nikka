@@ -2580,5 +2580,136 @@
         "分布と栽培史、花と果実の寸法と構造、文学での用例と語史"
       ]
     ]
+  },
+  "23": {
+    "name": "ホロムイイチゴ",
+    "latin": "Rubus chamaemorus",
+    "authority": "L.",
+    "family": "バラ科 キイチゴ属",
+    "origin": "北半球の北極圏と亜北極圏を中心に分布",
+    "seasonLabel": "収穫開始",
+    "season": "７月中旬（フィンランド南部）、８月上旬（北部）",
+    "photo": "023a",
+    "caption": "ノルウェー北部、Litløya島に自生するホロムイイチゴ。橙色に色づいた実が葉の上に立ち上がる。",
+    "author": "Littleisland lighthouse, Bjørn Tennøe",
+    "license": "by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cloudberries.jpg",
+    "summary": "英名はクラウドベリー。北方の湿原に育つこのキイチゴは、赤く染まったあとにもう一度色を変える。完熟の目印は、光を通す琥珀色の粒が、付け根からするりと離れること。",
+    "chapters": [
+      {
+        "title": "赤い実から琥珀色の実へ",
+        "images": [
+          {
+            "photo": "023b",
+            "caption": "若い実。赤く色づいた粒の下に、黄緑色の部分が残っている。",
+            "author": "Denis Barthel",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Chamaemorus_fruit.jpg"
+          },
+          {
+            "photo": "023c",
+            "caption": "橙色の粒が透けて見える果実。ノルウェーのエイドフィヨルドで撮影。",
+            "author": "Ryan Hodnett",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cloudberry_(Rubus_chamaemorus)_-_Eidfjord,_Norway_2021-07-25_(01).jpg"
+          }
+        ],
+        "sections": [
+          [
+            "一輪の花にいくつもの果実",
+            "表面に並ぶ丸い粒は、一粒ずつが小さな果実で、小核果と呼ばれる。１輪の花にある複数の子房がそれぞれ育ち、ひとかたまりの集合果になる。ミネソタ州の植物図鑑では、わずか数粒が集まった、ややいびつな球形の実が記録されている。"
+          ],
+          [
+            "三段階の色",
+            "初めは淡い黄緑色で、次に赤くなり、熟すと黄色から橙色を帯びる。完熟した実は果汁が多く、甘みと香りがあり、付け根から容易に外れる。フィンランドの野生ベリーの品質規格では、最上級の果色を、黄色またはわずかに赤みの残る黄色としている。"
+          ]
+        ]
+      },
+      {
+        "title": "花が咲いても実らない群落",
+        "images": [
+          {
+            "photo": "023d",
+            "caption": "コケの間から伸びた茎の先に咲く白い花。スウェーデンで撮影。",
+            "author": "Johan Spaedtke",
+            "license": "public domain",
+            "source": "https://commons.wikimedia.org/wiki/File:Rubus_chamaemorus_flowering.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "花の中心で見分ける雌雄",
+            "雄花と雌花は別々の株に咲く。ともに幅広い白い花弁をもち、細い茎の先に１輪ずつつく。雄花の中央には先端が黄色いおしべが密集する。雌花では緑色から黄色がかっためしべの花柱が集まり、その周囲を短く、花粉をつくらないおしべが囲む。"
+          ],
+          [
+            "地下でつながる茎",
+            "地上に見える茎は、地中を横に伸びる地下茎から次々に出る。１株が広がってできた大きな群落では、数多くの花がすべて同じ性をもつことがある。周囲に雄株しかなければ実をつける花がなく、雌株ばかりなら花粉が届かずに結実しないことがある。"
+          ]
+        ]
+      },
+      {
+        "title": "北の湿原の収穫暦",
+        "facts": [
+          [
+            "フィンランド語名",
+            "lakka、hilla、valokki、suomuurain"
+          ],
+          [
+            "草丈",
+            "約10〜25 cm（フィンランド）"
+          ],
+          [
+            "開花期",
+            "６月（フィンランド）"
+          ]
+        ],
+        "images": [
+          {
+            "photo": "023e",
+            "caption": "湿原の低い木々の間に見える黄橙色の実。エストニアで撮影。",
+            "author": "Ireen Trummer",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Rabamurakas.JPG"
+          }
+        ],
+        "sections": [
+          [
+            "湿原の水と夜霜",
+            "フィンランドでは各地の湿原に自生し、とくに北部の排水されていない湿地で収量が多い。湿原を横切る林道の脇や新しい排水溝の縁にも生える。北部では開花の頃に夜霜が花を傷めることがあり、収穫量が年によって大きく変わる。"
+          ],
+          [
+            "南から北へ",
+            "フィンランド南部で実を摘み始めるのは７月中旬。北部の摘み取りは８月上旬に始まる。生のまま食べるほか、搾ってジュースにし、果実を煮たベリーのスープやジャムにも加工する。サーミの人々には、摘み取った実を凍らせて冬の食料にする習慣がある。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "Arktiset Aromit｜Cloudberry（フィンランド）",
+        "https://www.arktisetaromit.fi/en/natural-products/berries/wild-berries/cloudberry/",
+        "現地名、成熟に伴う色の変化、湿原での生育、収穫期と利用"
+      ],
+      [
+        "Arktiset Aromit｜Quality classification standard for cleaned cloudberries",
+        "https://www.arktisetaromit.fi/en/information-for-pickers/quality/berries/cloudberry/",
+        "選別した野生果実の品質規格と最上級の果色"
+      ],
+      [
+        "Encyclopaedia Britannica｜Cloudberry",
+        "https://www.britannica.com/plant/cloudberry",
+        "分布、地下茎、小核果と北方の食文化"
+      ],
+      [
+        "Native Plant Trust｜Go Botany, Rubus chamaemorus",
+        "https://gobotany.nativeplanttrust.org/species/rubus/chamaemorus/",
+        "１輪の花からできる集合果と生育環境"
+      ],
+      [
+        "Minnesota Wildflowers｜Rubus chamaemorus",
+        "https://www.minnesotawildflowers.info/flower/cloudberry",
+        "雌雄の花の違い、果実の形、地下茎による群落の形成"
+      ]
+    ]
   }
 }
