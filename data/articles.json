@@ -2848,5 +2848,131 @@
         "英語の呼び名と食感"
       ]
     ]
+  },
+  "25": {
+    "name": "キワノ",
+    "latin": "Cucumis metuliferus",
+    "authority": "Jacques",
+    "family": "ウリ科 キュウリ属",
+    "origin": "アフリカ熱帯域・南部、アラビア半島南西部",
+    "seasonLabel": "成熟期",
+    "season": "雨季が終わり、つるが枯れたあとも成熟が続く（アフリカ南部）",
+    "photo": "025a",
+    "caption": "角のある橙色の果実と横断面。厚い果皮の内側に、半透明の果肉に包まれた種子が並ぶ。",
+    "author": "Ivar Leidus",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cucumis_metuliferus_fruit_-_whole_and_cross_section.jpg",
+    "summary": "キワノの角は、花が咲く頃にはすでにある。雌花の下に並ぶ軟らかな突起が、実の成長とともに鋭い角になる。アフリカ南部では、雨季が過ぎてつるが枯れたあとも、実はついたまま橙色に熟していく。",
+    "chapters": [
+      {
+        "title": "雌花の下の小さな角",
+        "images": [
+          {
+            "photo": "025b",
+            "caption": "支えに沿って伸びるキワノのつる。ドイツのクルーゼでの栽培例。",
+            "author": "Frank Vincentz",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Horngurke_-_Kiwano_-_Cucumis_metuliferus_im_Folienhaus,_kletternd_02_ies.jpg"
+          },
+          {
+            "photo": "025c",
+            "caption": "地面をはうつるについた緑色の実。色の濃い斑点と円すい形の突起が見える。",
+            "author": "Frank Vincentz",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Horngurke_-_Kiwano_-_Cucumis_metuliferus_im_Garten,_flach_07_ies.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "先に咲く雄花",
+            "長さが数メートルに達する一年草。巻きひげでほかの植物などによじ登り、地面をはっても育つ。種まきからおよそ８週間で黄色い雄花が咲き始め、数日遅れて雌花が開く。花粉を運ぶのは昆虫である。"
+          ],
+          [
+            "花弁の下にある子房",
+            "雄花は数輪が束になって咲くことがあるが、雌花は１輪ずつつく。雌花の花弁の下には、長さ１〜2.5センチの楕円形の子房があり、表面は大きく軟らかなとげに覆われる。実が育つと突起は根元が太くなり、長さ１〜1.5センチに達する。"
+          ]
+        ]
+      },
+      {
+        "title": "重さと色の変わる時期",
+        "facts": [
+          [
+            "果実の長さ",
+            "６〜16 cm"
+          ],
+          [
+            "果実の幅",
+            "３〜９ cm"
+          ],
+          [
+            "種子の長さ",
+            "５〜８ mm"
+          ]
+        ],
+        "images": [
+          {
+            "photo": "025d",
+            "caption": "南アフリカで栽培した完熟果から取り出した種子。一粒ずつを液体の入った袋が包んでいる。",
+            "author": "SAplants",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cucumis_metuliferus_1DS-II_7513.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "重さが先に頂点に達する",
+            "イスラエルでの栽培試験では、受粉後30〜40日で果実の重さが最大になり、平均約200グラムに達した。成分が変化し、果皮が緑色から黄色へと移る主な時期は、受粉後37〜51日だった。"
+          ],
+          [
+            "種子を包むゼリー",
+            "果皮は濃い緑のまだら模様から黄色を経て鮮やかな橙色になる。内側には、平たい種子が淡緑色のゼリー状の果肉に包まれている。若い実はキュウリに似た味がし、熟すと甘みの出るものもある。"
+          ]
+        ]
+      },
+      {
+        "title": "南部アフリカの食卓から輸出市場へ",
+        "sections": [
+          [
+            "実を焼く、葉を煮る",
+            "ボツワナのカラハリに暮らすサンの人々には、実を焼いて食べる習慣がある。ジンバブエでは若葉も野菜として使う。茎から外した葉を洗ってゆで、仕上げにピーナツバターを加える。"
+          ],
+          [
+            "輸出のためについた名前",
+            "和名はツノニガウリ。通称のキワノは、1980年代から商業栽培と輸出が行われたニュージーランドで、日本と米国の市場に売り込むためにつけられた。"
+          ],
+          [
+            "荷造りと角",
+            "実をそのまま積み重ねると、鋭い角が隣の実の皮を突き破る。米国の園芸作物の手引きには、ニュージーランドで紙やすりや金属やすりを使い、角の先を丸める作業が紹介されている。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "キュー王立植物園｜Plants of the World Online, Cucumis metuliferus",
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:116468-3",
+        "学名と自生域"
+      ],
+      [
+        "PROTA アフリカ熱帯植物資源｜Cucumis metuliferus",
+        "https://prota.prota4u.org/protav8.asp?h=M4&t=Cucumis,metuliferus&p=Cucumis+metuliferus",
+        "花と果実の構造、成熟の調査、各地の利用と流通史"
+      ],
+      [
+        "Claudia Myers｜Specialty and Minor Crops Handbook, Kiwano（74ページ）",
+        "https://gms.ctahr.hawaii.edu/gs/handler/getmedia.ashx?dt=3&g=12&moid=3201",
+        "成熟時の色、果肉の性状、荷造りの際の角の処理"
+      ],
+      [
+        "フロリダ大学｜What is this spiked fruit I found growing in the mucky area behind my office?",
+        "https://blogs.ifas.ufl.edu/nassauco/2017/06/17/q-spiked-fruit-found-growing-mucky-area-behind-office/",
+        "果皮と種子を包む組織の観察"
+      ],
+      [
+        "文部科学省｜食品成分表「７ 果実類」",
+        "https://www.mext.go.jp/component/b_menu/shingi/toushin/__icsFiles/afieldfile/2011/05/30/1299013_3.pdf",
+        "キワノの和名と別名、可食部の記載"
+      ]
+    ]
   }
 }
