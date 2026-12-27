@@ -2711,5 +2711,142 @@
         "雌雄の花の違い、果実の形、地下茎による群落の形成"
       ]
     ]
+  },
+  "24": {
+    "name": "フィンガーライム",
+    "latin": "Citrus australasica",
+    "authority": "F.Muell.",
+    "family": "ミカン科 ミカン属",
+    "origin": "オーストラリア東部の雨林",
+    "seasonLabel": "成熟期",
+    "season": "５〜６月（オーストラリア・ニューサウスウェールズ州）",
+    "photo": "024a",
+    "caption": "スペインで栽培された果実。左は切り口から果汁の粒を取り出したもの。手前には角ばった淡色の種子も見える。",
+    "author": "Ivar Leidus",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Finger_lime_with_juice_vesicles_and_seeds_partially_extracted.jpg",
+    "summary": "細長い実を横に切ると、半透明の球が一粒ずつほぐれる。口に入れてかむと、薄い袋がはじけて酸味のある果汁が広がる。英語で「シトラスキャビア」とも呼ばれるオーストラリアの柑橘。",
+    "chapters": [
+      {
+        "title": "丸い粒と星形の仕切り",
+        "images": [
+          {
+            "photo": "024b",
+            "caption": "赤い果実の断面。右半分から粒を取り出すと、中心から放射状に伸びる白い仕切りが現れる。",
+            "author": "Ivar the Boneful",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Finger_lime_-_half_and_half.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "果汁を包む砂じょう",
+            "柑橘の房の中に詰まる、果汁を蓄えた小さな袋を砂じょうと呼ぶ。多くの柑橘では細長い形をしている。フィンガーライムの砂じょうはほぼ球形で、互いに離れやすい。粒を取り出したあとも、果皮の内側には房を区切る膜が星形に残る。"
+          ],
+          [
+            "果皮と果肉の色",
+            "緑や黄のほか、紫や黒に近い皮の実もある。果肉の色も淡い緑から桃色、赤まで幅広い。カリフォルニア大学リバーサイド校の保存系統「CRC 1484」では、皮が紫がかった暗緑色で、果肉はほとんど白いと記録されている。"
+          ],
+          [
+            "香りと食感",
+            "フロリダ大学の園芸資料では、粒の風味をレモン、ライム、グレープフルーツが混じったような味と表現している。球形を保ったまま魚介料理に添え、かんだときの食感を生かす。"
+          ]
+        ]
+      },
+      {
+        "title": "雨林の木陰に育つ柑橘",
+        "facts": [
+          [
+            "樹高",
+            "最大約６ m"
+          ],
+          [
+            "葉身の長さ",
+            "１〜５ cm"
+          ],
+          [
+            "果実の長さ",
+            "多くは４〜８ cm"
+          ],
+          [
+            "果実の直径",
+            "約1.5〜2.5 cm"
+          ]
+        ],
+        "images": [
+          {
+            "photo": "024c",
+            "caption": "栽培株の花。淡い色の花弁の内側に、黄色い葯をつけたおしべが並ぶ。",
+            "author": "Nadiatalent",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Microcitrus_australasica_flower.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "林冠の下",
+            "オーストラリアのクイーンズランド州南東部からニューサウスウェールズ州北東部にかけて、高い木の下に育つ。ハワイ大学の資料には、この地域の先住民バンジャランの人々が使った呼び名として gulalung が記されている。"
+          ],
+          [
+            "葉の付け根のとげ",
+            "小さな葉には、もむと香りを放つ油点が多数ある。葉の付け根には、長さが最大2.5センチにもなるまっすぐなとげが１本ずつつく。白色から淡い桃色の花には、20〜25本のおしべがある。"
+          ]
+        ]
+      },
+      {
+        "title": "枝の上で迎える食べ頃",
+        "images": [
+          {
+            "photo": "024d",
+            "caption": "木についた緑色の実。細長い果皮の表面に細かな凹凸がある。",
+            "author": "Zaareo",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Citrus_australasica_green_fruit1.JPG"
+          }
+        ],
+        "sections": [
+          [
+            "種から育てた木",
+            "成長が遅く、種から育てた木が成熟するまでに15年かかることがある。栽培にはカラタチなどを台木にした接ぎ木も使われ、種から育てるより早く成熟する。"
+          ],
+          [
+            "収穫を決める張り",
+            "ハワイでは、開花から果実が熟すまでおよそ５か月を要する。収穫後に追熟しないため、果皮の色や大きさに加え、実に張りがあり、枝から容易に離れることも摘み取りの目安となる。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "ニューサウスウェールズ州植物誌｜Citrus australasica",
+        "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Citrus~australasica",
+        "果実と葉の寸法、花の構造、成熟期"
+      ],
+      [
+        "オーストラリア国立植物園｜Australian Finger Lime",
+        "https://www.anbg.gov.au/gnp/interns-2013/citrus-australasica.html",
+        "自生地、果皮と果肉の色、実生と接ぎ木"
+      ],
+      [
+        "ハワイ大学マノア校｜Finger Limes（2020）",
+        "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-56.pdf",
+        "果汁の粒の形、地域名、開花から収穫まで"
+      ],
+      [
+        "カリフォルニア大学リバーサイド校｜Microcitrus australasica CRC1484",
+        "https://citrusvariety.ucr.edu/crc1484",
+        "保存系統の果皮と果肉の観察記録"
+      ],
+      [
+        "フロリダ大学｜Something very different – the finger lime",
+        "https://blogs.ifas.ufl.edu/charlotteco/2024/08/07/something-very-different-the-finger-lime/",
+        "香味と料理での利用"
+      ],
+      [
+        "カリフォルニア大学｜Exploring the World of Unusual Citrus",
+        "https://ucanr.edu/blog/stanislaus-sprout/article/exploring-world-unusual-citrus",
+        "英語の呼び名と食感"
+      ]
+    ]
   }
 }
