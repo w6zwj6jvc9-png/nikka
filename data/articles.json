@@ -3071,5 +3071,126 @@
         "バリ島カランガスムの世界農業遺産、栽培される系統と農家の共同作業"
       ]
     ]
+  },
+  "27": {
+    "name": "カニステル",
+    "latin": "Lucuma campechiana",
+    "authority": "Kunth",
+    "family": "アカテツ科 ルクマ属",
+    "origin": "メキシコから中央アメリカ",
+    "seasonLabel": "主な収穫期",
+    "season": "10月〜翌２月（キューバ）",
+    "photo": "027a",
+    "caption": "二つに切ったカニステル。右には光沢のある褐色の種子が残り、左には種子が収まっていたくぼみが見える。",
+    "author": "Augustus Binu",
+    "license": "by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egg_fruit_cross_section_DS.jpg",
+    "summary": "英語でエッグフルーツ、日本語でクダモノタマゴとも呼ばれる。黄色い果肉は熟しても果汁がごく少なく、固ゆで卵の黄身に似た舌触りがある。皮のすぐ下と種子の周りでも、食感が違う。",
+    "chapters": [
+      {
+        "title": "黄身に似た果肉",
+        "images": [
+          {
+            "photo": "027b",
+            "caption": "インドネシア、ジャカルタの市場で撮影された果実。先が細くとがり、割れ目には黄色い果肉と大きな種子が見える。",
+            "author": "Kristof Zyskowski & Yulia Bereshpolova",
+            "license": "by/2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Sapotaceae-_Pouteria_campechiana_(Sawo_Mentega,_Butter_Sapote).jpg"
+          },
+          {
+            "photo": "027c",
+            "caption": "種子の表と裏。つやのある栗色の面と、光沢のない淡褐色の面がある。",
+            "author": "Omar hoftun",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pouteria_campechiana_seeds,_by_Omar_Hoftun.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "皮から中心へ",
+            "薄い皮のすぐ下では、果肉はやや硬く、粉を固めたようにほろほろとして、細い繊維が少し混じる。中心に向かうほど軟らかく、練ったペーストのようになる。甘みが強く、風味は焼き芋にもたとえられる。"
+          ],
+          [
+            "種子の二つの面",
+            "果肉に埋まる種子は硬く、両端がとがった楕円形をしている。表面の大部分は磨いたような栗色だが、腹側にはつやが乏しく、薄茶色から灰白色をした部分がある。"
+          ],
+          [
+            "カボチャの代わりに",
+            "米国フロリダ州では、生の果肉や軽く焼いた果肉に塩、こしょう、ライムの搾り汁などを添える食べ方がある。裏ごしした果肉はカスタードに混ぜたり、カボチャの代わりにパイに詰めたりする。"
+          ]
+        ]
+      },
+      {
+        "title": "枝先の葉と果実",
+        "facts": [
+          [
+            "果実の長さ",
+            "一般に約7.5〜12.5 cm"
+          ],
+          [
+            "果実の幅",
+            "約５〜7.5 cm"
+          ],
+          [
+            "開花から成熟まで",
+            "約５〜６か月"
+          ]
+        ],
+        "images": [
+          {
+            "photo": "027d",
+            "caption": "台湾で撮影されたカニステルの木。細長い葉が密集する枝先に、色づいた実が見える。",
+            "author": "A16898",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Pouteria_campechiana_D8195.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "クリーム色の花",
+            "枝先に光沢のある葉が集まる常緑樹。葉の付け根や、葉が落ちたあとの節に、香りのある小さな花が１輪ずつ、または数輪まとまって咲く。花は長さ約８〜11ミリで、絹糸のような毛に覆われる。"
+          ],
+          [
+            "緑から黄金色へ",
+            "未熟な実は皮が緑で、中身は硬く粘りがある。成熟につれて皮はレモン色から黄金色、淡い橙黄色に色づく。木の上で熟しきると柄の周りが割れて落ちることがあるため、成熟してまだ硬いうちに柄を切って収穫する。室温では３〜10日ほどで軟らかくなる。"
+          ]
+        ]
+      },
+      {
+        "title": "土地ごとに残る記録",
+        "sections": [
+          [
+            "バハマの細い実と丸い実",
+            "カニステルには紡錘形から球形に近いものまである。果樹研究者ジュリア・モートンの記録によると、バハマでは少なくとも1920年代には細長い型が一般的だった。1940年代には一部の庭園で幅の広い丸い型が見られるようになり、1950年代にはフロリダから大きな実をつける型が導入された。"
+          ],
+          [
+            "石垣島のスライド",
+            "国際農林水産業研究センターの研究アーカイブには、1989年に沖縄県石垣市で作成された「クダモノタマゴ（カニステル）」というスライドがある。短い解説には、果汁の少なさと、追熟させてから食べることが記されている。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "キュー王立植物園｜Plants of the World Online, Lucuma campechiana",
+        "https://powo.science.kew.org/taxon/787237-1",
+        "採用学名と自生域。従来の学名 Pouteria campechiana は異名として収録"
+      ],
+      [
+        "J. F. Morton（1987）｜Fruits of Warm Climates, Canistel",
+        "https://hort.purdue.edu/newcrop/morton/canistel.html",
+        "果肉と種子、花、成熟期、食べ方、バハマでの栽培史"
+      ],
+      [
+        "J. F. Morton｜東南アジア植物資源事典 PROSEA, Pouteria campechiana",
+        "https://plantuse.plantnet.org/en/Pouteria_campechiana_(PROSEA)",
+        "開花から成熟までの期間、果肉の加工と利用"
+      ],
+      [
+        "加藤眞次郎（1989）｜クダモノタマゴ（カニステル）",
+        "https://www.jircas.go.jp/ja/database/jircasresearcharchive/slide/01-097-09",
+        "国際農林水産業研究センター所蔵、沖縄県石垣市のスライドと解説"
+      ]
+    ]
   }
 }
