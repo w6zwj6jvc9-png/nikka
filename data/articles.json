@@ -3318,5 +3318,124 @@
         "山形県で「あけび」と呼ばれる食材の利用。植物の種を限定しない記録"
       ]
     ]
+  },
+  "29": {
+    "name": "ピタンガ",
+    "latin": "Eugenia uniflora",
+    "authority": "L.",
+    "family": "フトモモ科 ユーゲニア属",
+    "origin": "南アメリカ（ブラジル、ウルグアイなど）",
+    "seasonLabel": "収穫期",
+    "season": "3〜11月（石垣島）",
+    "photo": "029a",
+    "caption": "細い柄の先に下がる赤い果実。左には白い花が見える。",
+    "author": "CostaPPPR",
+    "license": "by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PitangaDSC_0973_01.jpg",
+    "summary": "ピタンガの実には、縦に七つか八つのふくらみが並ぶ。小さなカボチャに似た実は、熟すとやわらかく、輸送中に傷みやすい。完熟の色は木によって異なり、赤橙色の実を結ぶものも、黒に近い紫色に染まるものもある。",
+    "chapters": [
+      {
+        "title": "実の色と熟れ具合",
+        "facts": [
+          [
+            "別名",
+            "タチバナアデク、カボチャアデク"
+          ],
+          [
+            "英名",
+            "Surinam cherry、Brazil cherry"
+          ]
+        ],
+        "images": [
+          {
+            "photo": "029b",
+            "caption": "橙色の果実。柄の付け根から放射状に溝が走る。",
+            "author": "Meneerke bloem",
+            "license": "by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Eugenia_uniflora_fruit1.JPG"
+          }
+        ],
+        "sections": [
+          [
+            "緑から濃い赤へ",
+            "石垣島の国際農研が紹介する果実は直径2.5〜3センチ。上下が少し平たく、緑から黄、橙、赤へと色づく。赤くなり始めた頃はまだ酸味が強く、果皮が濃い赤に変わってから収穫すると甘い。"
+          ],
+          [
+            "三つの系統を比べる",
+            "サントスらは赤、赤橙、紫の実をつける三系統を選び、熟れ具合を四段階に分けて調べた。果皮と果肉を合わせて分析すると、どの系統でも成熟につれてタンニンが減り、色素のカロテノイドが増えた。調べた成分の量の違いには、熟れ具合よりも系統の違いが大きく影響していた。"
+          ],
+          [
+            "種子の平らな面",
+            "薄い皮の下には、果汁をたっぷり含んだ橙赤色の果肉がある。中の種子が一つだけのときは大きくて丸い。二つか三つ入っているときは一つずつが小さく、それぞれに平らな面がある。"
+          ]
+        ]
+      },
+      {
+        "title": "白い花と香る葉",
+        "images": [
+          {
+            "photo": "029c",
+            "caption": "開いた花と丸いつぼみ。花の中央から細い雄しべが伸びる。",
+            "author": "Gabriel Collares",
+            "license": "by/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Flor_da_pitangueira_(do_tupi_%27ybapytanga),_Eugenia_uniflora.jpg"
+          }
+        ],
+        "sections": [
+          [
+            "花弁は四枚、雄しべは五十本以上",
+            "葉の付け根から長い柄が伸び、白い花が一輪から四輪つく。四枚の花弁は後ろへ反り返り、淡い黄色の葯をつけた雄しべが五十〜六十本、束になって突き出す。ミツバチが集める花粉は豊富だが、蜜はほとんど出ない。"
+          ],
+          [
+            "床に敷く葉",
+            "若葉は銅色で、やがてつやのある濃い緑色になる。葉をつぶすと刺激の強い香りの油が出る。ブラジルには、ハエよけに家の床に葉を敷き、人が踏むたびに香りを立たせる習慣があった。"
+          ]
+        ]
+      },
+      {
+        "title": "枝から食卓まで",
+        "images": [
+          {
+            "photo": "029d",
+            "caption": "収穫して器に集めたピタンガ。赤の濃淡が一粒ずつ異なる。",
+            "author": "Hanay",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:%D7%A4%D7%A8%D7%99_%D7%A4%D7%99%D7%98%D7%A0%D7%92%D7%95_%D7%9C%D7%90%D7%97%D7%A8_%D7%A7%D7%98%D7%99%D7%A3..jpg"
+          }
+        ],
+        "sections": [
+          [
+            "一日に一度か二度の収穫",
+            "一輪の花が咲いてから実が熟すまではおよそ三週間。木全体では開花と結実が六〜八週間にわたる。早く摘むと樹脂のような香りが強く残るため、収穫期には一日に一度か二度、枝に残した実のうち完熟したものを摘み取る。"
+          ],
+          [
+            "果汁を生かす菓子",
+            "実の片側に縦の切れ目を入れ、開いて種子を取り出す。二〜三時間冷やすと樹脂に似た香りが和らぐ。モートンの果樹誌には、冷やす前に砂糖を振り、しみ出した果汁ごとイチゴの代わりにショートケーキにのせ、泡立てたクリームを添える食べ方が記されている。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "国際農林水産業研究センター｜熱帯・島嶼研究拠点保有熱帯果樹遺伝資源「ピタンガ」（32ページ）",
+        "https://www.jircas.go.jp/sites/default/files/publication/manual_guideline/manual_guideline62-_-.pdf",
+        "石垣島での収穫期、果実の大きさと色の変化、別名"
+      ],
+      [
+        "J. F. Morton（1987）｜Fruits of Warm Climates, Surinam Cherry",
+        "https://hort.purdue.edu/newcrop/morton/surinam_cherry.html",
+        "果実と種子の形、花と葉の特徴、ブラジルの暮らしと果実の調理例"
+      ],
+      [
+        "Mien A. Rifai｜東南アジア植物資源事典 PROSEA, Eugenia uniflora",
+        "https://plantuse.plantnet.org/en/Eugenia_uniflora_(PROSEA)",
+        "原産地、開花から成熟までの期間、収穫方法"
+      ],
+      [
+        "S. C. Santos ほか（2021）｜Chemistry & Biodiversity 18, e2100704",
+        "https://europepmc.org/article/MED/34610211",
+        "三系統の果実を四段階の熟度で比較した研究（論文要旨）"
+      ]
+    ]
   }
 }
