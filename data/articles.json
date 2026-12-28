@@ -3192,5 +3192,131 @@
         "国際農林水産業研究センター所蔵、沖縄県石垣市のスライドと解説"
       ]
     ]
+  },
+  "28": {
+    "name": "アケビ",
+    "latin": "Akebia quinata",
+    "authority": "(Houtt.) Decne.",
+    "family": "アケビ科 アケビ属",
+    "origin": "日本、朝鮮半島、中国",
+    "seasonLabel": "成熟期",
+    "season": "秋（日本）",
+    "photo": "028a",
+    "caption": "縦に開いたアケビ。厚い果皮の内側に白い果肉がのぞく。滋賀県米原市、伊吹山。",
+    "author": "Alpsdake",
+    "license": "by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akebia_quinata_(fruits_s20).jpg",
+    "summary": "秋にひとりでに裂けるアケビの実には、甘い部分とほろ苦い部分がある。甘いのは黒い種子を一粒ずつ包む白い層。山形の郷土料理では、その外側に残る厚い皮にきのこや味噌を詰めて焼く。",
+    "chapters": [
+      {
+        "title": "縦に開く実",
+        "images": [
+          {
+            "photo": "028b",
+            "caption": "まだ緑色の若い果実。中央から放射状につく。滋賀県米原市、伊吹山。",
+            "author": "Alpsdake",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Akebia_quinata_(young_fruits).jpg"
+          },
+          {
+            "photo": "028c",
+            "caption": "開いた実の内側。半透明の白い層を通して、密集した種子の輪郭が見える。滋賀県米原市、伊吹山。",
+            "author": "Alpsdake",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Akebia_quinata_(fruits_s12).jpg"
+          }
+        ],
+        "sections": [
+          [
+            "名の由来と裂け目",
+            "短いバナナに似た形の実は、熟すと紫色を帯び、長い方向に沿って割れる。アケビの名を、実が開く様子を表した「開け実」に由来するとみる説がある。同じアケビ科でも、ムベの実は熟しても開かない。"
+          ],
+          [
+            "種子を包む甘い層",
+            "切れ目から顔を出す白いかたまりには、小さな黒い種子がいくつも埋まっている。種子の表面を覆う半透明の組織を仮種皮（かしゅひ）と呼ぶ。ここに甘みがあり、実を食べた鳥が種子を運ぶ。"
+          ]
+        ]
+      },
+      {
+        "title": "ハナバチが先に訪れる花",
+        "facts": [
+          [
+            "開花期",
+            "３〜４月（日本）"
+          ],
+          [
+            "雄花の直径",
+            "約１〜1.5 cm"
+          ],
+          [
+            "雌花の直径",
+            "約2.5〜３ cm"
+          ]
+        ],
+        "images": [
+          {
+            "photo": "028d",
+            "caption": "一つの花房に咲く大きな雌花と小さな雄花。岐阜県揖斐川町、貝月山。",
+            "author": "Alpsdake",
+            "license": "by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Akebia_quinata_(flower).jpg"
+          }
+        ],
+        "sections": [
+          [
+            "５枚でひと葉",
+            "雑木林の木々が芽吹き始める春、アケビはつるに明るい緑の葉を広げる。１本の葉柄の先から５枚の小葉が手のひらのように開き、これで１枚の葉をつくる。近縁のミツバアケビは小葉が３枚ある。"
+          ],
+          [
+            "花房の付け根と先端",
+            "同じ花房の付け根に大きな雌花が、先端に小さな雄花がつく。どちらにも花弁はなく、紫色の花びらに見えるのはがく片。雄花の中心には６本のおしべが集まる。"
+          ],
+          [
+            "がく片を小さくした実験",
+            "アケビの花は蜜を出さない。2002年に発表された研究では、実験用に並べた花を訪れた単独性のハナバチは、初めに雌花に寄り、そのあと雄花へ移る傾向を示した。雌花のがく片を雄花と同じ大きさまで小さくすると、雌花を先に訪れる傾向が消えた。"
+          ]
+        ]
+      },
+      {
+        "title": "山形のあけび料理",
+        "sections": [
+          [
+            "ほろ苦い皮の味噌詰め",
+            "山形県では、あけびの皮を器にして丸ごと食べる料理が伝わる。ひき肉やマイタケを味噌や砂糖で煎り煮し、種子を取り除いた皮の中に詰める。口が開かないようにたこ糸で結び、焼き上げる。"
+          ],
+          [
+            "秋の皮を干しておく",
+            "農林水産省が記録した山形の食習慣では、あけびの旬は８月中旬から10月中旬。皮を天日で干して保存し、煮物にも使う。春には新芽が食材になり、つるは籠を編む材料になる。"
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      [
+        "国立科学博物館｜アケビ",
+        "https://www.kahaku.go.jp/research/db/botany/wild_p100/autumn/15_akebi.html",
+        "葉と花の形、開花期、果実と和名の由来に関する説"
+      ],
+      [
+        "日本薬学会｜今月の薬草 アケビ",
+        "https://www.pharm.or.jp/herb/lfx-index-YM-200604.htm",
+        "自生域、仮種皮、雄花と雌花の位置"
+      ],
+      [
+        "ノースカロライナ州立大学｜Akebia quinata",
+        "https://plants.ces.ncsu.edu/plants/akebia-quinata/",
+        "鳥による種子散布"
+      ],
+      [
+        "T. Kawagoe・N. Suzuki（2002）｜Ecological Research 17, 295–303",
+        "https://esj-journals.onlinelibrary.wiley.com/doi/10.1046/j.1440-1703.2002.00489.x",
+        "アケビの花の大きさと昆虫が訪れる順序を調べた実験（論文要旨）"
+      ],
+      [
+        "農林水産省｜うちの郷土料理 あけびの味噌詰め焼き／あけびの油焼き",
+        "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/akebinomisozumeyaki_yamagata.html",
+        "山形県で「あけび」と呼ばれる食材の利用。植物の種を限定しない記録"
+      ]
+    ]
   }
 }
